@@ -1,0 +1,6 @@
+print("TARJETA DE PRESENTACIÓN 💻")
+print("--------------------------")
+print("Nombre: Carlos Pérez")
+print("Edad: 16 años")
+print("Ciudad: Quetzaltenango")
+print("Pasatiempos: Jugar al Futbol")

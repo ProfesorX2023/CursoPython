@@ -1,0 +1,7 @@
+print("Cargando",end="")
+print(".",end="")
+print(".",end="")
+print(".",end="")
+print("Uno",end=" - ")
+print("Dos",end=" - ")
+print("Tres",end=" - ")

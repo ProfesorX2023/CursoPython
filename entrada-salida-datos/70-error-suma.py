@@ -1,0 +1,5 @@
+numero1 = input("Introduce tu numero 1: ")
+numero2 = input("Introduce tu numero 2: ")
+print("La suma es:",numero1+numero2)
+print("Tipo de numero 1", type(numero1))
+print("Tipo de numero 2", type(numero2))

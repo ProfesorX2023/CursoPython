@@ -1,0 +1,6 @@
+print("Línea 1\nLínea 2\nLínea 3")
+print("Producto\tPrecio")
+print("Pan\t\t\tQ1.00")
+print("Leche\t\tQ12.00")
+print("Ella dijo \"hola\"")
+print("Ruta: C\\User\\Ana")

@@ -1,0 +1,1 @@
+#Usa type() para averiguar el tipo de: 42, 42.0, "42",False,"False" y None

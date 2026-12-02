@@ -1,0 +1,5 @@
+print("Guatemala","El Salvador","Honduras")
+print("Guatemala","El Salvador","Honduras",sep=", ")
+print("15","09","2026",sep="/")
+print("www","academiafibonacci","com","gt",sep=".")
+print("A","B","C",sep="")

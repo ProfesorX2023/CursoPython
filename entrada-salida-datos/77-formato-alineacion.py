@@ -1,0 +1,5 @@
+print(f"[{'Python':<12}]")
+print(f"[{'Python':>12}]")
+print(f"{'Python':^12}")
+print(f"[{'Python':*^12}]")
+print(f"[{7:03}]")

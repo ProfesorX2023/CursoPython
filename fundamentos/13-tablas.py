@@ -1,0 +1,5 @@
+print("7 por 1 es igual a ", 7 * 1)
+print("7 por 2 es igual a ", 7 * 2)
+print("7 por 3 es igual a ", 7 * 3)
+print("7 por 4 es igual a ", 7 * 4)
+print("7 por 5 es igual a ", 7 * 5)

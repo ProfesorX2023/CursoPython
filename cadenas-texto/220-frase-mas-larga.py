@@ -1,0 +1,19 @@
+'''
+    Pide una frase y mestra la palabra más larga
+'''
+
+frase = input("Ingrese una frase: ")
+frase = frase.replace(", "," ")
+
+palabras = frase.split()
+mas_larga = ""
+
+for palabra in palabras:
+    if len(palabra) > len(mas_larga):
+        mas_larga = palabra
+
+if mas_larga == "":
+    print("No ingresó ninguna palabra")
+else:
+    print("La palabras más larga es:",mas_larga)
+    print("Tiene",len(mas_larga),"letras")
